@@ -29,7 +29,7 @@ Snapcraft uses the OpenSwitch debs to build the snap.
 ## Install And Test the 'dell-vm' Snap.
 
     cd ~/opx/opx-build-snap
-    sudo snap install openswitch-dell-vm*.snap
+    sudo snap install --devmode --dangerous openswitch-dell-vm*.snap
     openswitch-dell-vm.test_opx
 
 ## Remove the Snap.

@@ -8,7 +8,7 @@ This procedure will build an OpenSwitch snap, install it locally, and test it.
 
 The following procedures have been tested on a Ubuntu Xenial system with git-pbuilder.
 
-Create a Vagrant box using opxDevlUbuntu/Vagrantfile.
+Create a [Vagrant](https://www.vagrantup.com/) box using http://github.com/mabnhdev/opx-build-snap/blob/master/opxDevelUbuntu/Vagrantfile
 
 ## Build The OpenSwitch Debs
 
